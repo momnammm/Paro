@@ -3,6 +3,16 @@ this is a website on my besties birthday it has wishes in it.
 ## demo 
 
 https://parsaa.netlify.app
+
+## How to use this
+
+**step 1** clone the repo
+
+**step 2** click on the index.html file 
+
+
+
+
 ## how it works
 so i basically made this pookie  website on my besties birthday so when you get in you can read chidhood moments and birthday wishes.
 and when you will scroll down  then in the end of the page you will see a text that basically means dont u dare think that i made this website by using ai. i wrote the text and made coded the
