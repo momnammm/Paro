@@ -1,5 +1,9 @@
 # parsa birthday
 this is a website on my besties birthday it has wishes in it.
+
+<img width="1883" height="914" alt="image" src="https://github.com/user-attachments/assets/c580440d-50e8-49d9-8e26-6806cdfaa40e" />
+
+
 ## demo 
 
 https://parsaa.netlify.app
